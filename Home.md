@@ -9,3 +9,5 @@ Layperson here, so this is just a collection of what I've found (will try to sou
 Guides so far:
 * [Ear](https://github.com/kmolo/owners-guide-human-body/wiki/Ear)
 
+Wiki maintenance guides:
+* [How to be notified when this wiki is updated](https://github.com/kmolo/owners-guide-human-body/wiki/z-How-to-be-notified-about-GitHub-wiki-updates)
