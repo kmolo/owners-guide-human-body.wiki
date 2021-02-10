@@ -7,6 +7,5 @@ It stems from the frustration that folks might know more about the regular worki
 Layperson here, so this is just a collection of what I've found (will try to source everything added). DO NOT USE THIS AS MEDICAL ADVICE!
 
 Guides so far:
-
-    Ear
+* [Ear](https://github.com/kmolo/owners-guide-human-body/wiki/Ear)
 
